@@ -92,3 +92,6 @@ A suite of **20 deterministic developer micro-APIs** (FastAPI + Cloudflare Worke
 <div align="center">
   <sub>Crafted with passion for clean software, robust security, and autonomous engineering.</sub>
 </div>
+
+- **PyPI (`uvx mcp-ai-guardrails`)**: [`mcp-ai-guardrails` v0.3.1](https://pypi.org/project/mcp-ai-guardrails/) · Indexed on [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails) & [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-mateidslx-mcp-ai-guardrails-server-5d64baa4)
+- **Latest Writeup**: [Sub-60ms Disposable Email & Trial-Abuse Blocker on Cloudflare Workers](https://dev.to/mateidslx/how-i-built-a-sub-60ms-disposable-email-trial-abuse-blocker-on-cloudflare-workers-12729-domains-22l6)

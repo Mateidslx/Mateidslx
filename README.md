@@ -46,9 +46,11 @@ I engineer high-throughput backend services, secure communication layers, and au
 
 [![Mateidslx/mcp-ai-guardrails-server MCP server](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server/badges/score.svg)](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
 
-A suite of **18 deterministic developer micro-APIs** (FastAPI + Cloudflare Workers, `0` 5xx across live burst tests, free tiers on RapidAPI) paired with open-source tooling:
+A suite of **20 deterministic developer micro-APIs** (FastAPI + Cloudflare Workers, `0` 5xx across live burst tests, free tiers on RapidAPI) paired with open-source tooling:
 
 - **[mcp-ai-guardrails-server](https://github.com/Mateidslx/mcp-ai-guardrails-server)** — Zero-dependency Python MCP server with 9 deterministic security, compliance & SEO tools (**Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` · [Glama (rated A)](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)).
+- **[disposable-email-blocker-starter](https://github.com/Mateidslx/disposable-email-blocker-starter)** — Sub-60ms Edge disposable email blocker (12,729+ domains, DoH MX/SPF/DMARC, Gmail anti-trial-abuse key).
+- **[zero-chromium-invoice-pdf-starter](https://github.com/Mateidslx/zero-chromium-invoice-pdf-starter)** — Zero-Chromium A4 PDF invoice & SEPA QR generator (~35 ms, 102 req/s).
 - **[og-image-generator-no-chromium](https://github.com/Mateidslx/og-image-generator-no-chromium)** — Zero-Chromium dynamic 1200×630 PNG OG card generator (~111 ms server-side, Next.js / Astro / CLI starters).
 - **[n8n-ai-agent-guardrails](https://github.com/Mateidslx/n8n-ai-agent-guardrails)** — 5 validated n8n JSON guardrail workflows (Prompt Injection, PII/Secret Redaction, JSON Repair, SQL Safety, Webhook HMAC).
 - **[eu-einvoice-ubl-facturx-cli](https://github.com/Mateidslx/eu-einvoice-ubl-facturx-cli)** — Stdlib Python CLI for EU UBL 2.1 / Factur-X / EN 16931 invoice validation.

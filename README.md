@@ -48,11 +48,15 @@ I engineer high-throughput backend services, secure communication layers, and au
 
 A suite of **18 deterministic developer micro-APIs** (FastAPI + Cloudflare Workers, `0` 5xx across live burst tests, free tiers on RapidAPI) paired with open-source tooling:
 
-- **[mcp-ai-guardrails-server](https://github.com/Mateidslx/mcp-ai-guardrails-server)** — Zero-dependency Python MCP server with 9 deterministic security, compliance & SEO tools (**Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` · [Glama (rated B)](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)).
+- **[mcp-ai-guardrails-server](https://github.com/Mateidslx/mcp-ai-guardrails-server)** — Zero-dependency Python MCP server with 9 deterministic security, compliance & SEO tools (**Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` · [Glama (rated A)](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)).
 - **[og-image-generator-no-chromium](https://github.com/Mateidslx/og-image-generator-no-chromium)** — Zero-Chromium dynamic 1200×630 PNG OG card generator (~111 ms server-side, Next.js / Astro / CLI starters).
 - **[n8n-ai-agent-guardrails](https://github.com/Mateidslx/n8n-ai-agent-guardrails)** — 5 validated n8n JSON guardrail workflows (Prompt Injection, PII/Secret Redaction, JSON Repair, SQL Safety, Webhook HMAC).
 - **[eu-einvoice-ubl-facturx-cli](https://github.com/Mateidslx/eu-einvoice-ubl-facturx-cli)** — Stdlib Python CLI for EU UBL 2.1 / Factur-X / EN 16931 invoice validation.
-- **[kai-apis-starters](https://github.com/Mateidslx/kai-apis-starters)** — Full starter kit & docs ([Developer Portal](https://kai-docs.kai-apis.workers.dev) · [GitHub Pages](https://mateidslx.github.io/kai-apis-starters/) · [DEV.to Benchmarks Article](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)).
+- **[kai-apis-starters](https://github.com/Mateidslx/kai-apis-starters)** — Full starter kit & docs ([Live 6-Tool Edge Sandbox & OG Studio](https://kai-docs.kai-apis.workers.dev) · [GitHub Pages](https://mateidslx.github.io/kai-apis-starters/) · [DEV.to Benchmarks Article](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)).
+
+---
+
+<p align="center"><a href="https://kai-docs.kai-apis.workers.dev"><img src="https://raw.githubusercontent.com/Mateidslx/og-image-generator-no-chromium/main/assets/card-obsidian-dev.png" alt="Zero-Chromium 1200x630 OG Card Preview" width="680" /></a></p>
 
 ---
 
